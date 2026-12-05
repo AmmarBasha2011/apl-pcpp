@@ -1,0 +1,20 @@
+{
+  "name": "pcpp",
+  "package": "pcpp",
+  "version": "1.0.0",
+  "title": "مكتبة pcpp — مكتبة pcpp للغة APL للغة APL",
+  "description": "مكتبة pcpp للغة APL. كلمات عربية للغة APL تلف حزمة pcpp.",
+  "entry": "pcpp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pcpp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pcpp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pcpp"
+}
